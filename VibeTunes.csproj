@@ -10,6 +10,7 @@
     <Version>1.2.2</Version>
     <Product>VibeTunes Desktop</Product>
     <Description>VibeTunes Music Player for Windows</Description>
+    <DefaultItemExcludes>$(DefaultItemExcludes);installer\**</DefaultItemExcludes>
   </PropertyGroup>
 
   <ItemGroup>
