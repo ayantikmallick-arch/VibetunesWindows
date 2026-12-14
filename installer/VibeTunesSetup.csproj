@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>VibeTunesSetup</AssemblyName>
+    <RootNamespace>VibeTunesSetup</RootNamespace>
+    <Version>1.2.2</Version>
+    <Product>VibeTunes Installer</Product>
+    <Description>Setup Wizard for VibeTunes Desktop</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\VibeTunes-Windows-v1.2.2.zip">
+      <LogicalName>VibeTunesPayload.zip</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

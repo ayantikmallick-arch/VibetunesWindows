@@ -9,7 +9,8 @@
 
 ## Download
 
-* **Direct Windows Executable Download (Latest v1.2.1):** [Download `VibeTunes.exe`](https://github.com/ayantikmallick-arch/VibetunesWindows/releases/latest/download/VibeTunes.exe)
+* **Windows Installer Setup Wizard (Recommended, v1.2.2):** [Download `VibeTunesSetup.exe`](https://github.com/ayantikmallick-arch/VibetunesWindows/releases/latest/download/VibeTunesSetup.exe)
+* **Portable Zip / Direct App (v1.2.2):** [Download `VibeTunes-Windows-v1.2.2.zip`](https://github.com/ayantikmallick-arch/VibetunesWindows/releases/latest/download/VibeTunes-Windows-v1.2.2.zip)
 * **All Releases:** [View Releases](https://github.com/ayantikmallick-arch/VibetunesWindows/releases)
 * **Android APK & Web Repo:** [ayantikmallick-arch/Vibetunes](https://github.com/ayantikmallick-arch/Vibetunes)
 
@@ -17,7 +18,8 @@
 
 ## Features
 
-- **Standalone Windows App (`VibeTunes.exe`):** Runs on Windows 10 / 11 (x64) with zero manual runtime setup.
+- **Full Windows Setup Wizard (`VibeTunesSetup.exe`):** Choose install location, create Desktop & Start Menu shortcuts, register Windows Installed Apps uninstaller, and launch VibeTunes automatically.
+- **Browser-Based Google Sign-In:** Clicking Sign in with Google opens your default web browser (`Chrome`/`Edge`) and seamlessly returns your authenticated session to VibeTunes Desktop via a local callback.
 - **Cross-Device Control (Phone ↔ PC ↔ Web):** Sign in with the same email on Android, Windows, and Web to see all active devices under the **Devices** pill and remotely play, pause, skip, or cast your current track to any device.
 - **Spotify-Style Recent Searches & Artist Profiles:** Browse recently played songs and searched artists, open any Artist Profile, and play their tracks sequentially.
 - **Rotato AI Mood DJ & Synced Lyrics:** Instant AI playlists and real-time synced lyrics via LRCLIB + Lyrica.
