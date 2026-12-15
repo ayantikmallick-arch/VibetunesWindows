@@ -7,13 +7,13 @@
     <Nullable>enable</Nullable>
     <AssemblyName>VibeTunesSetup</AssemblyName>
     <RootNamespace>VibeTunesSetup</RootNamespace>
-    <Version>1.2.4</Version>
+    <Version>1.2.5</Version>
     <Product>VibeTunes Installer</Product>
     <Description>Setup Wizard for VibeTunes Desktop</Description>
   </PropertyGroup>
 
   <ItemGroup>
-    <EmbeddedResource Include="..\VibeTunes-Windows-v1.2.4.zip">
+    <EmbeddedResource Include="..\VibeTunes-Windows-v1.2.5.zip">
       <LogicalName>VibeTunesPayload.zip</LogicalName>
     </EmbeddedResource>
   </ItemGroup>
