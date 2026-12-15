@@ -9,8 +9,8 @@
 
 ## Download
 
-* **Windows Installer Setup Wizard (Recommended, v1.2.3):** [Download `VibeTunesSetup.exe`](https://github.com/ayantikmallick-arch/VibetunesWindows/releases/latest/download/VibeTunesSetup.exe)
-* **Portable Zip / Direct App (v1.2.3):** [Download `VibeTunes-Windows-v1.2.3.zip`](https://github.com/ayantikmallick-arch/VibetunesWindows/releases/latest/download/VibeTunes-Windows-v1.2.3.zip)
+* **Windows Installer Setup Wizard (Recommended, v1.2.4):** [Download `VibeTunesSetup.exe`](https://github.com/ayantikmallick-arch/VibetunesWindows/releases/latest/download/VibeTunesSetup.exe)
+* **Portable Zip / Direct App (v1.2.4):** [Download `VibeTunes-Windows-v1.2.4.zip`](https://github.com/ayantikmallick-arch/VibetunesWindows/releases/latest/download/VibeTunes-Windows-v1.2.4.zip)
 * **All Releases:** [View Releases](https://github.com/ayantikmallick-arch/VibetunesWindows/releases)
 * **Android APK & Web Repo:** [ayantikmallick-arch/Vibetunes](https://github.com/ayantikmallick-arch/Vibetunes)
 

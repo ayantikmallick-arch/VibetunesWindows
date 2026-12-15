@@ -7,7 +7,7 @@
     <Nullable>enable</Nullable>
     <AssemblyName>VibeTunes</AssemblyName>
     <RootNamespace>VibeTunesWindows</RootNamespace>
-    <Version>1.2.3</Version>
+    <Version>1.2.4</Version>
     <Product>VibeTunes Desktop</Product>
     <Description>VibeTunes Music Player for Windows</Description>
     <DefaultItemExcludes>$(DefaultItemExcludes);installer\**</DefaultItemExcludes>

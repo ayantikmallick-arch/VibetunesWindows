@@ -89,7 +89,7 @@ namespace VibeTunesSetup
 
         public SetupForm()
         {
-            Text = "VibeTunes Desktop v1.2.3 — Setup";
+            Text = "VibeTunes Desktop v1.2.4 — Setup";
             Size = new Size(520, 390);
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
