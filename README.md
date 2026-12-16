@@ -16,6 +16,14 @@
 
 ---
 
+## What's New in v1.2.8
+
+- **Browser-Based Google & Phone OTP Sign-In:** Both Google Sign-In and Phone OTP open in your default browser and redirect cleanly back into VibeTunes Desktop via the local callback.
+- **Native App & Installer Icon:** Added a multi-size VibeTunes icon to `VibeTunes.exe` and `VibeTunesSetup.exe`.
+- **Native-Style YouTube Playback & Queue Fixes:** Synced frontend YouTube player bar/lyrics/history integration, race-free search pre-warming, and non-wrapping queue playback.
+
+---
+
 ## Features
 
 - **Full Windows Setup Wizard (`VibeTunesSetup.exe`):** Choose install location, create Desktop & Start Menu shortcuts, register Windows Installed Apps uninstaller, and launch VibeTunes automatically.
