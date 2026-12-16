@@ -113,7 +113,7 @@ namespace VibeTunesWindows
             try
             {
                 string target = rawUrl;
-                if (target.Contains("/apk-google-auth") && !target.Contains("win_callback="))
+                if ((target.Contains("/apk-google-auth") || target.Contains("/apk-phone-auth")) && !target.Contains("win_callback="))
                 {
                     string cb = $"http://127.0.0.1:{_authPort}/auth-callback/";
                     target += (target.Contains("?") ? "&" : "?") + "win_callback=" + Uri.EscapeDataString(cb);
