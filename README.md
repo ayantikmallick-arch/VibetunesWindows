@@ -20,6 +20,7 @@
 
 - **Browser-Based Google & Phone OTP Sign-In:** Both Google Sign-In and Phone OTP open in your default browser and redirect cleanly back into VibeTunes Desktop via the local callback.
 - **Native App & Installer Icon:** Added a multi-size VibeTunes icon to `VibeTunes.exe` and `VibeTunesSetup.exe`.
+- **Fast & Accurate Stream Resolution:** Parallel JioSaavn, Gaana, and YouTube Music resolution with non-blocking early exit, in-flight deduplication, and strict title/artist/version matching so every click plays the exact track you chose.
 - **Native-Style YouTube Playback & Queue Fixes:** Synced frontend YouTube player bar/lyrics/history integration, race-free search pre-warming, and non-wrapping queue playback.
 
 ---
